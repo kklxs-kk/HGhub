@@ -13,7 +13,6 @@ jobs:
     permissions:
       contents: write
     env:
-      APPLE_DEVELOPMENT_TEAM: "ABCDE12345"
     steps:
       - uses: actions/checkout@v4
 
